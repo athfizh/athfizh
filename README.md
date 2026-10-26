@@ -14,7 +14,7 @@ Beyond the code editor, I actively cultivate my communication and strategic skil
 
 <img align="right" alt="Mobile Development" width="350" src="https://raw.githubusercontent.com/abhisheknaiidu/abhisheknaiidu/master/code.gif">
 
-- 🎓 **Current Status**: 5th Semester Student (D-IV Informatics Engineering, 3.8 GPA)
+- 🎓 **Current Status**: 5th Semester Student (D-IV Informatics Engineering, 3.86 GPA)
 - 🌱 **Current Focus**: Mobile Development (Flutter), UI/UX Design & AI Fundamentals
 - 💼 **Experience**: Fullstack Web Development (Laravel, Filament, Tailwind)
 - 🎯 **Leadership**: Managing 60+ cabinet members & strategic tech-events at HMTI
