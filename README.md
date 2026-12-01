@@ -1,47 +1,33 @@
 # Athaulla Hafizh
 
 **Project Coordination & Technical Delivery**
-Informatics Engineering @ Politeknik Negeri Malang · Malang, Indonesia
+Malang, Indonesia · [Portfolio](https://athfizh.github.io/portofolio-athaulla-hafizh/) · [LinkedIn](https://www.linkedin.com/in/athaullahafizh/)
 
-I run the proposal, monitoring, and evaluation process for 11 programs across 5 departments and 60+ members at HMTI Polinema. I also build software, which is why I can read a technical plan and ask whether it will ship.
+I plan the work, then I check it shipped. Most of that practice came from running a year of program delivery: 11 programs, five departments, 60+ people. The rest came from building the software myself.
 
 ---
 
 ## What I do
 
-- **Program coordination** — 11 programs across 5 departments, with proposal, execution, and evaluation stage gates
-- **Document control** — a monitoring tracker, a document SOP, and an archive process for a 60+ member organization
-- **Stakeholder management** — campus administration, two partner communities (WRI, ITDEC), and 60+ active members
-- **Technical delivery** — requirements, scope, and handover for web and mobile products
+- **Plan and track delivery** — scope written and frozen, one tracker per term, status per item rather than per chat thread
+- **Keep documents moving** — a written SOP for proposals, letters, certificates, and archiving, so nothing stalls at a signature
+- **Run the meeting rhythm** — fixed cadence, minutes required, decisions recorded with where they were made
+- **Build the thing** — Laravel, Filament, and Docker on the back end; Tailwind and vanilla JS on the front
 
 ---
 
-## Impact
+## Selected work
 
-| Metric | Value |
-|---|---|
-| Active members coordinated | 60+ |
-| Departments led | 5 |
-| Programs under governance | 11 |
-| Coordination sessions per flagship project | 5 (Rakor 1-3, Sharing 1-2) |
-| Funding streams managed | 3 (campus DIPA, reserve fund, self-funded) |
-| Digital products delivered | 3 |
-| GPA | 3.86 / 4.00 |
+### Building a Delivery Process from Scratch
+Eleven programs a year, five departments, no single place to check status. I designed the stage gates, the tracker, the document SOP, and the coordination cadence, then ran it for a term.
+`process design` `stage gates` `document control` `status reporting`
 
----
+### Tulusbesar Village Information System
+Full-Stack Developer, Aug 2026. Village data resources in Filament, map-based location input, Google sign-in, and QR, PDF, and Word generation on an existing Laravel app. Containerized with Docker.
+`laravel` `filament` `map input` `document generation` `docker` → [tulusbesar.com](https://tulusbesar.com)
 
-## Case studies
-
-### 1. HMTI Program Delivery & Governance
-Chairman, 2026/2027. Built the delivery process for a 60+ member organization: proposal-LPJ stage gates, a live monitoring tracker, a document-control SOP, and a standardized retrospective.
-`program management` `stage-gate control` `document control` `stakeholder communication`
-
-### 2. Tulusbesar Village Information System
-Project Lead & Full-Stack Developer, Aug 2026. Gathered requirements from village stakeholders, scoped features, and handed over a live site.
-`requirements` `scope control` `delivery` `handover` → [tulusbesar.com](https://tulusbesar.com)
-
-### 3. SehatSync
-Co-Developer & Project Researcher, Dec 2025. Health referral concept delivered under competition deadline: QR data transfer, UU PDP compliance, SATUSEHAT interoperability. 3rd Place, Smart City, INTERKOM 2025.
+### SehatSync
+Co-Developer, Dec 2025. Health referral concept delivered under competition deadline: QR data transfer, UU PDP compliance, SATUSEHAT interoperability. 3rd Place, Smart City, INTERKOM 2025.
 `deadline delivery` `risk and compliance` `solution presentation`
 
 Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-portfolio)
@@ -50,11 +36,11 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 
 ## Toolkit
 
-**PM competencies:** Project Planning · Scope Management · Stakeholder Management · Risk and Issue Tracking · Document Control (SOP) · Meeting Facilitation · Status Reporting · Retrospective · Requirements Gathering · Team Leadership
+**Delivery:** Project Planning · Scope Management · Stakeholder Management · Risk and Issue Tracking · Document Control (SOP) · Meeting Facilitation · Status Reporting · Requirements Gathering
 
 **Tools:** Google Workspace · Notion · Trello · GitHub Projects · Spreadsheet trackers · Jira (learning) · Asana (learning)
 
-**Technical literacy:** Laravel · PHP · Filament · MySQL · Tailwind CSS · Vite · Docker · Git · Flutter · TensorFlow Lite · Python
+**Build:** Laravel · PHP · Filament · MySQL · Tailwind CSS · Vite · Docker · Git · Flutter · TensorFlow Lite · Python
 
 ---
 
@@ -66,7 +52,7 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 - Intensive Camp UI/UX Design — Special Skill Indonesia, 2025
 - Machine Learning Bootcamp & Intensive Camp — Special Skill Indonesia, 2025
 - Belajar Dasar Pemrograman Web — Dicoding, 2024
-- **In progress:** Google Project Management Certificate
+- **Next up:** Google Project Management Certificate, target 2027
 
 ---
 
@@ -79,9 +65,9 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 
 ## Currently
 
-- Building a public PM portfolio: case studies, charter, WBS, RACI, risk register
-- Studying toward the Google Project Management Certificate
-- Open to Project Coordinator, PMO Intern, and Project Management Intern roles
+- Publishing case studies, charters, WBS, and risk registers
+- Building Kenali Batikmu, an Android batik recognition app
+- Open to Project Coordinator, PMO, and project management internship roles
 
 ---
 
