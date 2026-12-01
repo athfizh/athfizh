@@ -3,7 +3,10 @@
 **Project Coordination & Technical Delivery**
 Malang, Indonesia · [Portfolio](https://athfizh.github.io/portofolio-athaulla-hafizh/) · [LinkedIn](https://www.linkedin.com/in/athaullahafizh/)
 
-I plan the work, then I check it shipped. Most of that practice came from running a year of program delivery: 11 programs, five departments, 60+ people. The rest came from building the software myself.
+An Informatics Engineering student at Politeknik Negeri Malang (GPA 3.86/4.00) focused on project delivery. Has run the delivery
+process for 11 programs across five departments and 60+ members, and has built web modules for three products. Reads a technical
+plan, questions the estimate, and keeps a project moving until it ships. Currently preparing for the Google Project Management
+Certificate.
 
 ---
 
