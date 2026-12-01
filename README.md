@@ -74,8 +74,8 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 ## GitHub Activity
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=athfizh&show_icons=true&theme=transparent&hide_border=true" alt="Athaulla's GitHub Stats" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=athfizh&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=athfizh&theme=transparent" alt="Athaulla's GitHub Stats" height="165" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=athfizh&theme=transparent" alt="Top Languages" height="165" />
 </p>
 
 <p align="center">
