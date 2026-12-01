@@ -9,10 +9,10 @@ I plan the work, then I check it shipped. Most of that practice came from runnin
 
 ## What I do
 
-- **Plan and track delivery** — scope written and frozen, one tracker per term, status per item rather than per chat thread
-- **Keep documents moving** — a written SOP for proposals, letters, certificates, and archiving, so nothing stalls at a signature
-- **Run the meeting rhythm** — fixed cadence, minutes required, decisions recorded with where they were made
-- **Build the thing** — Laravel, Filament, and Docker on the back end; Tailwind and vanilla JS on the front
+- **Plan and track delivery:** scope written and frozen, one tracker per term, status per item rather than per chat thread
+- **Keep documents moving:** a written SOP for proposals, letters, certificates, and archiving, so nothing stalls at a signature
+- **Run the meeting rhythm:** fixed cadence, minutes required, decisions recorded with where they were made
+- **Build the thing:** Laravel, Filament, and Docker on the back end; Tailwind and vanilla JS on the front
 
 ---
 
@@ -46,20 +46,20 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 
 ## Certifications
 
-- Engineer AI Agents with Agent Development Kit (ADK) — Google, 2026
-- Create Your First Gemini Enterprise Application — Google, 2026
-- Building LLM Applications With Prompt Engineering — NVIDIA, 2025
-- Intensive Camp UI/UX Design — Special Skill Indonesia, 2025
-- Machine Learning Bootcamp & Intensive Camp — Special Skill Indonesia, 2025
-- Belajar Dasar Pemrograman Web — Dicoding, 2024
+- Engineer AI Agents with Agent Development Kit (ADK) · Google, 2026
+- Create Your First Gemini Enterprise Application · Google, 2026
+- Building LLM Applications With Prompt Engineering · NVIDIA, 2025
+- Intensive Camp UI/UX Design · Special Skill Indonesia, 2025
+- Machine Learning Bootcamp & Intensive Camp · Special Skill Indonesia, 2025
+- Belajar Dasar Pemrograman Web · Dicoding, 2024
 - **Next up:** Google Project Management Certificate, target 2027
 
 ---
 
 ## Awards
 
-- 2nd Place, English Speech — INTERKOM 2026
-- 3rd Place, Smart City — INTERKOM 2025 (SehatSync)
+- 2nd Place, English Speech · INTERKOM 2026
+- 3rd Place, Smart City · INTERKOM 2025 (SehatSync)
 
 ---
 
@@ -71,11 +71,25 @@ Full case studies and artifacts: [pm-portfolio](https://github.com/athfizh/pm-po
 
 ---
 
+## GitHub Activity
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=athfizh&show_icons=true&theme=transparent&hide_border=true" alt="Athaulla's GitHub Stats" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=athfizh&layout=compact&theme=transparent&hide_border=true" alt="Top Languages" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=athfizh&theme=transparent&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
 ## Connect
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:athaullahafizh@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/athaullahafizh/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-111111?style=for-the-badge&logo=googlechrome&logoColor=white)](https://athfizh.github.io/portofolio-athaulla-hafizh/)
 [![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/athfizh)
+![Profile Views](https://komarev.com/ghpvc/?username=athfizh&style=for-the-badge&color=0e75b6)
 
 > *"Wong Liyo Ngerti Opo."*
