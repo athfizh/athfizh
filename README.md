@@ -42,8 +42,6 @@ Full-Stack Developer, Aug 2026. Village data resources in Filament, map-based lo
 Co-Developer, Dec 2025. Health referral concept built against a competition deadline: QR data transfer, UU PDP compliance, SATUSEHAT interoperability. 3rd Place, Smart City, INTERKOM 2025.
 `deadline delivery` `risk and compliance` `solution presentation`
 
-Case studies, charter, WBS, RACI, and risk register: [pm-portfolio](https://github.com/athfizh/pm-portfolio)
-
 ---
 
 ## Toolkit
