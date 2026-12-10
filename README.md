@@ -17,7 +17,7 @@ I coordinate project delivery and write production code across web, mobile, and 
 | Area | Track Record |
 |---|---|
 | **Project Delivery** | Coordinated 11 programs/year across 5 departments; standardized approval stages, document SOPs, and a unified status tracker over a full term. |
-| **Full-Stack Web** | Shipped Laravel + Filament systems: village data platform ([tulusbesar.com](https://tulusbesar.com)), JTI internship portal, and PlayTest ID. |
+| **Full-Stack Web** | Shipped Laravel + Filament systems: village data platform ([tulusbesar.com](https://tulusbesar.com)), MAGANGIN internship portal, and Lab NCS website. |
 | **Mobile (Flutter)** | Built a 15-week documented Flutter app with Clean Architecture, offline-first SQLite, FCM, and Gemini SSE streaming. |
 | **Desktop (Java)** | Built a Java Swing POS and inventory system backed by PostgreSQL, BCrypt, HikariCP, and real-time multi-user sync. |
 | **ML & Computer Vision** | Implemented preprocessing, regression, classification, clustering, ANN/CNN, and OpenCV pipelines in Python. |
